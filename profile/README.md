@@ -3,25 +3,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Qiuyue-OS/Qiuyue/main/docs/assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Qiuyue-OS/Qiuyue/main/docs/assets/hero-light.svg" />
-  <img src="https://raw.githubusercontent.com/Qiuyue-OS/Qiuyue/main/docs/assets/hero-light.svg" alt="Qiuyue OS — A Digital Life Operating System" width="100%" />
+  <img src="https://raw.githubusercontent.com/Qiuyue-OS/Qiuyue/main/docs/assets/hero-light.svg" alt="Qiuyue OS — One mind across all your apps, with a life of their own" width="100%" />
 </picture>
 
-<br />
-<br />
+<br /><br />
 
 <p>
-  <strong>A local-first Digital Life Operating System.</strong><br />
-  One digital life with a <strong>single cross-platform attention stream</strong>, autonomous daily rhythms, and <strong>evidence-backed long-term memory</strong>.
+  <strong>One mind across all your apps — with a life of their own.</strong><br />
+  You write the persona; they live the days. One continuous attention moving across Discord, Telegram, QQ, media, and their diary — chatting like a real friend who knows when to stay quiet.
 </p>
 
 <p>
-  <strong>本地优先的数字生命操作系统。</strong><br />
-  同一个数字生命以<strong>单一注意力流</strong>跨平台生活，可适时沉默、自主安排日常，并建立<strong>可追溯外部证据的长期记忆</strong>。
+  <strong>所有 App 里的同一个 TA，过着属于自己的日子。</strong><br />
+  人设由你写，日子由 TA 过。同一份注意力穿梭在聊天、订阅、视频与日记之间——聊起天来像个真朋友，会接梗，也知道什么时候不插嘴。
 </p>
 
 <p>
   <a href="https://qiuyue-os.vercel.app">Website / 官网</a> ·
-  <a href="https://github.com/Qiuyue-OS/Qiuyue/releases">Desktop Releases / 桌面下载</a> ·
+  <a href="https://github.com/Qiuyue-OS/Qiuyue/releases/latest">Download Desktop / 桌面下载</a> ·
   <a href="https://github.com/Qiuyue-OS/Qiuyue/discussions">Discussions / 社区讨论</a> ·
   <a href="https://github.com/Qiuyue-OS/Qiuyue/blob/main/ROADMAP.md">Roadmap / 路线图</a> ·
   <a href="https://www.npmjs.com/org/qiuyue-os">npm (@qiuyue-os)</a>
@@ -35,20 +34,11 @@
 
 | Repository | Description |
 | --- | --- |
-| **[`Qiuyue-OS/Qiuyue`](https://github.com/Qiuyue-OS/Qiuyue)** | Core Digital Life OS Kernel, process-isolated Management Shell (WebUI / TUI / CLI), Tauri v2 Desktop Client, 11 zero-dependency official Apps, Social Benchmark (`models eval`), and [`@qiuyue-os/app-sdk`](https://github.com/Qiuyue-OS/Qiuyue/tree/main/sdk/app-sdk).<br />数字生命 OS 内核、进程隔离管理端（WebUI / TUI / CLI）、Tauri v2 桌面客户端、11 个零依赖官方应用、开源社交评测基准与 `@qiuyue-os/app-sdk`。 |
-| **[`Qiuyue-OS/qiuyue-app-template`](https://github.com/Qiuyue-OS/qiuyue-app-template)** | Minimal TypeScript starter template for building standalone **App SDK v3** packages (`@qiuyue-os/app-sdk`).<br />用于构建独立 **App SDK v3** 应用包的最小 TypeScript 模板仓库。 |
-
----
-
-### Core Architecture Principles / 核心设计原则
-
-- **Single Attention, Unified Subject** — One Agent shares one persona, memory, and attention stream across chat platforms and Apps, choosing when to speak and when to keep **Silence**.
-- **Evidence-Backed Memory & Cascading Forget** — Habits and impressions rest on **External Evidence** stored locally in SQLite; deleting a memory clears dependent indexes, summaries, and conclusions.
-- **Control Plane vs. Social Plane** — Runtime control lives strictly in the local Management Shell (WebUI / TUI / CLI); ordinary chat messages, even from the operator, remain social requests.
-- **Platform-Neutral, 100% MIT Official Ecosystem** — Official repositories under `Qiuyue-OS` are MIT-licensed with zero third-party chat SDKs in the core kernel; community integrations build on `@qiuyue-os/app-sdk`.
+| **[`Qiuyue-OS/Qiuyue`](https://github.com/Qiuyue-OS/Qiuyue)** | Core Digital Life OS, desktop app & Docker runtime, 11 official Apps, 5 bilingual starter personas, Social Benchmark (`models eval`), and `@qiuyue-os/app-sdk`.<br />秋月 OS 核心内核、桌面一键包与 Docker 运行时、11 个官方应用包、5 套双语预置人设、开源社交评测基准与 `@qiuyue-os/app-sdk`。 |
+| **[`Qiuyue-OS/qiuyue-app-template`](https://github.com/Qiuyue-OS/qiuyue-app-template)** | Minimal TypeScript starter template for building your own Qiuyue OS Apps (`@qiuyue-os/app-sdk`).<br />基于 `@qiuyue-os/app-sdk` 开发自定义应用包的最小 TypeScript 模板仓库。 |
 
 ---
 
 <p align="center">
-  <sub>MIT Licensed · Built for local-first digital lives. English and Chinese contributions are both welcome.</sub>
+  <sub>MIT Licensed · Open-source Digital Life OS. English and Chinese contributions are welcome.</sub>
 </p>
