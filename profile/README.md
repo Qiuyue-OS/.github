@@ -19,7 +19,7 @@
 </p>
 
 <p>
-  <a href="https://qiuyue-os.vercel.app">Website / 官网</a> ·
+  <a href="https://qiuyue-os.github.io">Website / 官网</a> ·
   <a href="https://github.com/Qiuyue-OS/Qiuyue/releases/latest">Download Desktop / 桌面下载</a> ·
   <a href="https://github.com/Qiuyue-OS/Qiuyue/discussions">Discussions / 社区讨论</a> ·
   <a href="https://github.com/Qiuyue-OS/Qiuyue/blob/main/ROADMAP.md">Roadmap / 路线图</a> ·
